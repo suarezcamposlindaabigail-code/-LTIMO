@@ -1,0 +1,7 @@
+streamlit>=1.32
+pandas>=2.0
+pulp>=2.7
+folium>=0.15
+streamlit-folium>=0.18
+plotly>=5.18
+matplotlib>=3.8
